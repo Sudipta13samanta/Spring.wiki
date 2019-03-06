@@ -2,8 +2,8 @@ In Dependency Injection, you do not have to create your objects but have to desc
 
 In general, dependency injection can be done in three ways, namely :
 
-Constructor Injection
-Setter Injection
-Interface Injection
+1. Constructor Injection
+2. Setter Injection
+3. Interface Injection
 
 In Spring Framework, only constructor and setter injections are used.
