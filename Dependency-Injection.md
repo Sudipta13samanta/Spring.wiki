@@ -9,5 +9,5 @@ In general, dependency injection can be done in three ways, namely :
 In Spring Framework, only constructor and setter injections are used.
 
 * Which DI would you suggest Constructor-based or setter-based DI?
-Constructor Injection -> Full dependency 
-Setter Injection -> Partial dependency 
+-> Constructor Injection -> Full dependency 
+-> Setter Injection -> Partial dependency 
