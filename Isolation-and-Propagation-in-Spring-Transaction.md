@@ -3,7 +3,7 @@
 
 * PROPAGATION_REQUIRED, means that the same transaction will be used if there is an already opened transaction in the current bean method execution context.
 * PROPAGATION_REQUIRES_NEW, means that a new physical transaction will always be created by the container.
-PROPAGATION_MANDATORY, states that an existing opened transaction must already exist. If not an exception will be thrown by the container.
+* PROPAGATION_MANDATORY, states that an existing opened transaction must already exist. If not an exception will be thrown by the container.
 * PROPAGATION_NOT_SUPPORTED, will execute outside of the scope of any transaction. If an opened transaction already exists it will be paused.
 * PROPAGATION_SUPPORTS, will execute in the scope of a transaction if an opened transaction already exists. If there isn't an already opened transaction the method will execute anyway but in a non-transactional way.
 * PROPAGATION_NEVER, states that an existing opened transaction must not already exist. If a transaction exists an exception will be thrown by the container.
